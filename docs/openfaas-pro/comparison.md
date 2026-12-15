@@ -17,7 +17,7 @@ All the items below are included in the standard self-service/license-only packa
 | Suitability                 | PoCs, non-production, experimentation & non-commercial use only | Event processing the edge, with low scaling requirements  | Production, business critical, or PoC | Regulated companies which may have additional legal and compliance requirements |
 | Resale                      | No                | Subject to agreement | No                     | Subject to agreement |
 | SLA                         | n/a               | n/a                  | n/a                    | Response within 1 business day for P1 (with ESA) |
-| Buying process              | n/a               | Annual via invoice (SWIFT/ACH) | Monthly via credit card, or via annual invoice (SWIFT/ACH)    | Annual invoice/purchase order (SWIFT/ACH). |
+| Buying process              | n/a               | Annual via invoice (SWIFT) | Monthly via credit card, or via annual invoice (SWIFT)    | Annual invoice/purchase order (SWIFT). |
 | Legal review of contract/red-lining | n/a       | n/a                       | n/a                     | Subject to Enterprise Support Agreement |
 | Signing of Mutual NDA       | n/a               | n/a                       | n/a                    | Subject to agreement |
 | Additional compliance needs | n/a               |                       n/a | n/a                    | Subject to agreement |
